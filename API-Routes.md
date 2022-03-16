@@ -15,7 +15,7 @@ Users can view projects created by other users and create their own project serv
 - `GET /projects/<project_id>`
 - `POST /projects`
 - `PUT /projects/<project_id>`
-- `DELETE /projects/<projects_id>`
+- `DELETE /projects/<project_id>`
 
 
 ## Messages
