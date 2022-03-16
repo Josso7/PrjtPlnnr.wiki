@@ -10,5 +10,12 @@
 
 - A logged in user can create their own project server.
 - A logged in user can create new text channels in their project server.
-- A logged in user add messages  
-- A logged in user can edit the title, and description of their video 
+- A logged in user server owner can create a to-do list channel in their project server.
+- A logged in user server owner can edit channel names and delete channels.
+
+## Messages 
+
+- A logged in user can send messages in a server.
+- A logged in user can view all messages in server channels.
+- A logged in user can edit their messages in a server.
+- A logged in user can delete their messages in a server.
